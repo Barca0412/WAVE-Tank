@@ -1,0 +1,6 @@
+{
+  "stunManhattan": [4, 5, 6, 7],
+  "dodgeRange": [8, 10, 12, 14],
+  "ambushMemoryFrames": [8, 12, 16],
+  "bombManhattan": [1, 2, 3]
+}

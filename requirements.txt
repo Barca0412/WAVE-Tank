@@ -1,0 +1,4 @@
+# Zero required dependencies — everything uses the stdlib.
+# The tools below are optional QoL. Uncomment as needed.
+# python-dotenv    # nicer .env loading (we ship a minimal loader in agentank.py)
+# rich             # prettier tables

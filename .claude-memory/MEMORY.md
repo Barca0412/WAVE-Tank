@@ -1,0 +1,6 @@
+- [User profile](user_profile.md) — who you're working with and how they iterate
+- [Project state](project_state.md) — WAVEMaker tank + toolkit state as of last commit
+- [Feedback: minimal + measurable changes](feedback_minimal_changes.md) — user's preferred iteration style
+- [Feedback: honest failure reports](feedback_honest_reports.md) — always compare Sim vs real, never oversell
+- [AgenTank API reference](reference_agentank_api.md) — where the docs and endpoints live
+- [Tank code architecture](tank_architecture.md) — PARAMS, decision stack, state, patterns learned

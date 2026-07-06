@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.watch_state.json
+evolve_log.csv
+best_params.json
+matches/
+.venv/
+.DS_Store
